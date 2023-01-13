@@ -1,4 +1,5 @@
 Welcome to the API-Project wiki!
+```js
 store = {
   session: {},
   spots: {
@@ -70,3 +71,4 @@ store = {
     },
   },
 };
+```
